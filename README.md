@@ -12,6 +12,7 @@ CPU Architecture · Microarchitectural Attacks · Rowhammer · Spectre · Formal
 
 ### Selected Publications
 
+- **A Rowhammer attack on Fil-C's software capabilities** — arXiv preprint, 2026
 - **ALARM: Active LeArning of Rowhammer Mitigations** — HASP 2022 (co-located with MICRO 2022)
 - **Systematic Analysis of Programming Languages and Their Execution Environments for Spectre Attacks** — ICISSP 2022
 - **Security Assessment of ARX-Design Hash Functions against Algebraic Cryptanalysis** — ICEE 2018
